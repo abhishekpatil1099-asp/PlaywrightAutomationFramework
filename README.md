@@ -9,8 +9,8 @@
 - Checkout Flow
 - Page Object Model (POM)
 - Data Driven Testing
-- Run Tests
+## Run Tests
 - npm install
 - npx playwright test
-- Generate Report
+## Generate Report
 - npx playwright show-report
